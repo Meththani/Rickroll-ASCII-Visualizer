@@ -2,16 +2,6 @@
 
 A minimalist, full-screen ASCII animation player. It starts the supplied Tenor animation and the included audio automatically, loops both continuously, and shows **no playback buttons, menus, status bars, or window decorations**.
 
-## What happens when you launch it
-
-1. The app automatically downloads the exact GIF from the Tenor link below on first launch and saves it in `assets/rrt_reference.gif`.
-2. Every animation frame is converted into coloured ASCII characters. The original frame colours are retained, so the person is rendered as a coloured character portrait rather than as ordinary video.
-3. The included audio starts automatically.
-4. The GIF loops continuously, and the audio track repeats continuously.
-5. Press **Esc** or **Q** to exit. You can also use Alt+F4. There are no on-screen controls.
-
-The animation and audio loop independently, so they do not stop at the same time.
-
 ## Windows setup
 
 1. Install Python 3.10 or newer from <https://www.python.org/downloads/>. During setup, enable **Add Python to PATH**.
@@ -57,9 +47,7 @@ The audio file included here was converted from the MP3 uploaded with the reques
 - `Esc` / `Q` exits; Alt+F4 is also supported
 
 ## Source references
-
-- User-provided animation: <https://tenor.com/view/rrt-gif-8620676838080875721>
 - User-provided music reference: <https://www.youtube.com/watch?v=dQw4w9WgXcQ>
-- Visual inspiration: <https://github.com/iremcnar/eyeTutorial>
+
 
 The GIF and music remain the property of their respective rights holders. This project ZIP includes only the audio file supplied by the user; the Tenor GIF is fetched directly from Tenor on the first launch.
